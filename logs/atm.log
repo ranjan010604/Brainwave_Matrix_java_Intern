@@ -1,0 +1,306 @@
+2025-09-07 02:27:51.667 [main] INFO  persistence.FileDataStorage - Created data directory
+2025-09-07 02:27:51.676 [main] INFO  persistence.FileDataStorage - Data file does not exist, creating new empty accounts map
+2025-09-07 02:27:51.685 [main] INFO  persistence.FileDataStorage - Data file does not exist, creating new empty accounts map
+2025-09-07 02:27:51.717 [main] INFO  persistence.FileDataStorage - Saved 1 accounts to storage
+2025-09-07 02:27:51.722 [main] INFO  persistence.FileDataStorage - Added new account: admin
+2025-09-07 02:27:51.723 [main] INFO  consoleui.ATM - Admin account created
+2025-09-07 02:27:51.723 [main] INFO  consoleui.ATM - ATM system initialized
+2025-09-07 02:27:51.730 [main] INFO  consoleui.ATM - ATM system started
+2025-09-07 02:32:34.763 [main] INFO  consoleui.ATM - User admin logged in successfully
+2025-09-07 02:33:54.990 [main] INFO  persistence.FileDataStorage - Saved 1 accounts to storage
+2025-09-07 02:33:54.992 [main] INFO  consoleui.ATM - Account admin deposited: $200000.0
+2025-09-07 02:34:48.628 [main] INFO  persistence.FileDataStorage - Saved 1 accounts to storage
+2025-09-07 02:34:48.630 [main] INFO  consoleui.ATM - Account admin withdrew: $10000.0
+2025-09-07 02:34:58.585 [main] INFO  consoleui.ATM - User admin logged out
+2025-09-07 13:02:34.941 [main] INFO  persistence.FileDataStorage - Loaded 1 accounts from storage
+2025-09-07 13:02:34.946 [main] INFO  consoleui.ATM - ATM system initialized
+2025-09-07 13:02:34.950 [main] INFO  consoleui.ATM - ATM system started
+2025-09-07 13:04:54.934 [main] INFO  consoleui.ATM - User admin logged in successfully
+2025-09-07 13:06:06.481 [main] INFO  persistence.FileDataStorage - Loaded 1 accounts from storage
+2025-09-07 13:06:06.486 [main] INFO  consoleui.ATM - ATM system initialized
+2025-09-07 13:06:06.489 [main] INFO  consoleui.ATM - ATM system started
+2025-09-07 13:06:16.659 [main] WARN  consoleui.ATM - Failed login attempt for account: admin
+2025-09-07 13:06:30.636 [main] INFO  consoleui.ATM - User admin logged in successfully
+2025-09-07 13:10:44.227 [main] INFO  persistence.FileDataStorage - Loaded 1 accounts from storage
+2025-09-07 13:10:44.232 [main] INFO  consoleui.ATM - ATM system initialized
+2025-09-07 13:10:44.235 [main] INFO  consoleui.ATM - ATM system started
+2025-09-07 13:10:54.584 [main] INFO  consoleui.ATM - User admin logged in successfully
+2025-09-07 13:12:20.133 [main] INFO  persistence.FileDataStorage - Loaded 1 accounts from storage
+2025-09-07 13:12:20.137 [main] INFO  consoleui.ATM - ATM system initialized
+2025-09-07 13:12:20.141 [main] INFO  consoleui.ATM - ATM system started
+2025-09-07 13:12:42.049 [main] INFO  consoleui.ATM - User admin logged in successfully
+2025-09-07 13:14:50.294 [main] INFO  persistence.FileDataStorage - Loaded 1 accounts from storage
+2025-09-07 13:14:50.299 [main] INFO  consoleui.ATM - ATM system initialized
+2025-09-07 13:14:50.305 [main] INFO  consoleui.ATM - ATM system started
+2025-09-07 13:15:05.216 [main] INFO  consoleui.ATM - User admin logged in successfully
+2025-09-07 13:15:17.906 [main] INFO  consoleui.ATM - User admin logged out
+2025-09-07 13:15:20.456 [main] INFO  consoleui.ATM - ATM system shutdown
+2025-09-07 13:15:31.664 [main] INFO  persistence.FileDataStorage - Loaded 1 accounts from storage
+2025-09-07 13:15:31.669 [main] INFO  consoleui.ATM - ATM system initialized
+2025-09-07 13:15:31.673 [main] INFO  consoleui.ATM - ATM system started
+2025-09-07 13:20:43.730 [main] INFO  consoleui.ATM - User admin logged out
+2025-09-07 13:20:47.134 [main] INFO  consoleui.ATM - ATM system shutdown
+2025-09-07 13:21:06.272 [main] INFO  persistence.FileDataStorage - Loaded 1 accounts from storage
+2025-09-07 13:21:06.276 [main] INFO  consoleui.ATM - ATM system initialized
+2025-09-07 13:21:06.280 [main] INFO  consoleui.ATM - ATM system started
+2025-09-07 18:18:53.368 [main] INFO  consoleui.ATM - User admin logged in successfully
+2025-09-07 18:20:19.416 [main] INFO  persistence.FileDataStorage - Saved 1 accounts to storage
+2025-09-07 18:20:19.418 [main] INFO  consoleui.ATM - Account admin withdrew: $190000.0
+2025-09-07 18:20:50.582 [main] INFO  persistence.FileDataStorage - Saved 1 accounts to storage
+2025-09-07 18:20:50.582 [main] INFO  consoleui.ATM - Account admin deposited: $7.6754765756779E13
+2025-09-07 18:22:09.153 [main] INFO  consoleui.ATM - User admin logged out
+2025-09-07 18:22:30.065 [main] INFO  persistence.FileDataStorage - Loaded 1 accounts from storage
+2025-09-07 18:22:30.066 [main] INFO  persistence.FileDataStorage - Saved 2 accounts to storage
+2025-09-07 18:22:30.067 [main] INFO  persistence.FileDataStorage - Added new account: 3743826054
+2025-09-07 18:22:30.067 [main] INFO  consoleui.ATM - New account created: 3743826054
+2025-09-07 18:25:56.985 [main] WARN  consoleui.ATM - Failed login attempt for account: 
+2025-09-07 18:26:10.995 [main] WARN  consoleui.ATM - Failed login attempt for account: 3743826054
+2025-09-07 18:26:25.574 [main] INFO  consoleui.ATM - User admin logged in successfully
+2025-09-07 18:34:11.158 [qtp1482746434-45] INFO  persistence.FileDataStorage - Loaded 2 accounts from storage
+2025-09-07 18:34:19.983 [qtp1482746434-44] INFO  persistence.FileDataStorage - Loaded 2 accounts from storage
+2025-09-07 18:34:37.865 [qtp1482746434-45] INFO  persistence.FileDataStorage - Loaded 2 accounts from storage
+2025-09-07 18:34:37.866 [qtp1482746434-45] INFO  persistence.FileDataStorage - Loaded 2 accounts from storage
+2025-09-07 18:34:37.869 [qtp1482746434-45] INFO  persistence.FileDataStorage - Saved 2 accounts to storage
+2025-09-07 18:35:00.632 [qtp1482746434-44] INFO  persistence.FileDataStorage - Loaded 2 accounts from storage
+2025-09-07 18:35:00.633 [qtp1482746434-44] INFO  persistence.FileDataStorage - Loaded 2 accounts from storage
+2025-09-07 18:35:00.634 [qtp1482746434-44] INFO  persistence.FileDataStorage - Saved 2 accounts to storage
+2025-09-07 18:35:23.553 [qtp1482746434-45] INFO  persistence.FileDataStorage - Loaded 2 accounts from storage
+2025-09-07 18:35:23.553 [qtp1482746434-45] INFO  persistence.FileDataStorage - Loaded 2 accounts from storage
+2025-09-07 18:35:23.554 [qtp1482746434-45] INFO  persistence.FileDataStorage - Loaded 2 accounts from storage
+2025-09-07 18:35:23.555 [qtp1482746434-45] INFO  persistence.FileDataStorage - Saved 2 accounts to storage
+2025-09-07 18:36:02.090 [qtp1482746434-44] INFO  persistence.FileDataStorage - Loaded 2 accounts from storage
+2025-09-07 18:36:32.193 [qtp1482746434-45] INFO  persistence.FileDataStorage - Loaded 2 accounts from storage
+2025-09-07 18:36:32.195 [qtp1482746434-45] INFO  persistence.FileDataStorage - Loaded 2 accounts from storage
+2025-09-07 18:36:32.196 [qtp1482746434-45] INFO  persistence.FileDataStorage - Saved 3 accounts to storage
+2025-09-07 18:36:32.196 [qtp1482746434-45] INFO  persistence.FileDataStorage - Added new account: 8809515169
+2025-09-07 18:36:40.130 [qtp1482746434-44] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 18:36:46.387 [qtp1482746434-45] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 18:36:46.388 [qtp1482746434-45] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 18:36:46.389 [qtp1482746434-45] INFO  persistence.FileDataStorage - Saved 3 accounts to storage
+2025-09-07 18:36:51.395 [qtp1482746434-44] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 18:47:13.254 [qtp1723086930-43] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 21:55:42.231 [qtp1723086930-57] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 21:55:52.195 [qtp1723086930-53] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 21:58:26.807 [qtp1723086930-57] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 21:58:56.799 [qtp1723086930-34] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 21:59:05.898 [qtp1723086930-57] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 21:59:14.851 [qtp1723086930-34] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 21:59:14.851 [qtp1723086930-34] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 21:59:14.856 [qtp1723086930-34] INFO  persistence.FileDataStorage - Saved 3 accounts to storage
+2025-09-07 21:59:27.176 [qtp1723086930-57] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 21:59:27.177 [qtp1723086930-57] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 21:59:27.178 [qtp1723086930-57] INFO  persistence.FileDataStorage - Saved 3 accounts to storage
+2025-09-07 22:00:42.977 [qtp1723086930-56] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 22:00:51.825 [qtp1723086930-57] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 22:00:51.827 [qtp1723086930-57] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 22:00:51.828 [qtp1723086930-57] INFO  persistence.FileDataStorage - Saved 3 accounts to storage
+2025-09-07 22:01:09.579 [qtp1723086930-56] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 22:01:09.582 [qtp1723086930-56] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 22:01:09.583 [qtp1723086930-56] INFO  persistence.FileDataStorage - Saved 3 accounts to storage
+2025-09-07 22:01:54.125 [qtp1723086930-62] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 22:01:54.126 [qtp1723086930-62] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 22:08:37.082 [main] INFO  spark.staticfiles.StaticFilesConfiguration - StaticResourceHandler configured with folder = /web
+2025-09-07 22:08:37.123 [Thread-0] INFO  org.eclipse.jetty.util.log - Logging initialized @696ms to org.eclipse.jetty.util.log.Slf4jLog
+2025-09-07 22:08:37.169 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - == Spark has ignited ...
+2025-09-07 22:08:37.169 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - >> Listening on 0.0.0.0:4567
+2025-09-07 22:08:37.171 [Thread-0] INFO  org.eclipse.jetty.server.Server - jetty-9.4.48.v20220622; built: 2022-06-21T20:42:25.880Z; git: 6b67c5719d1f4371b33655ff2d047d24e171e49a; jvm 11.0.28+6
+2025-09-07 22:08:37.205 [Thread-0] INFO  org.eclipse.jetty.server.session - DefaultSessionIdManager workerName=node0
+2025-09-07 22:08:37.205 [Thread-0] INFO  org.eclipse.jetty.server.session - No SessionScavenger set, using defaults
+2025-09-07 22:08:37.210 [Thread-0] INFO  org.eclipse.jetty.server.session - node0 Scavenging every 660000ms
+2025-09-07 22:08:37.220 [Thread-0] ERROR spark.Spark - ignite failed
+java.io.IOException: Failed to bind to /0.0.0.0:4567
+	at org.eclipse.jetty.server.ServerConnector.openAcceptChannel(ServerConnector.java:349) ~[jetty-server-9.4.48.v20220622.jar:9.4.48.v20220622]
+	at org.eclipse.jetty.server.ServerConnector.open(ServerConnector.java:310) ~[jetty-server-9.4.48.v20220622.jar:9.4.48.v20220622]
+	at org.eclipse.jetty.server.AbstractNetworkConnector.doStart(AbstractNetworkConnector.java:80) ~[jetty-server-9.4.48.v20220622.jar:9.4.48.v20220622]
+	at org.eclipse.jetty.server.ServerConnector.doStart(ServerConnector.java:234) ~[jetty-server-9.4.48.v20220622.jar:9.4.48.v20220622]
+	at org.eclipse.jetty.util.component.AbstractLifeCycle.start(AbstractLifeCycle.java:73) ~[jetty-util-9.4.48.v20220622.jar:9.4.48.v20220622]
+	at org.eclipse.jetty.server.Server.doStart(Server.java:401) ~[jetty-server-9.4.48.v20220622.jar:9.4.48.v20220622]
+	at org.eclipse.jetty.util.component.AbstractLifeCycle.start(AbstractLifeCycle.java:73) ~[jetty-util-9.4.48.v20220622.jar:9.4.48.v20220622]
+	at spark.embeddedserver.jetty.EmbeddedJettyServer.ignite(EmbeddedJettyServer.java:154) ~[spark-core-2.9.4.jar:?]
+	at spark.Service.lambda$init$2(Service.java:633) ~[spark-core-2.9.4.jar:?]
+	at java.lang.Thread.run(Thread.java:829) [?:?]
+Caused by: java.net.BindException: Address already in use: bind
+	at sun.nio.ch.Net.bind0(Native Method) ~[?:?]
+	at sun.nio.ch.Net.bind(Net.java:459) ~[?:?]
+	at sun.nio.ch.Net.bind(Net.java:448) ~[?:?]
+	at sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:227) ~[?:?]
+	at sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:80) ~[?:?]
+	at org.eclipse.jetty.server.ServerConnector.openAcceptChannel(ServerConnector.java:344) ~[jetty-server-9.4.48.v20220622.jar:9.4.48.v20220622]
+	... 9 more
+2025-09-07 22:10:08.233 [main] INFO  spark.staticfiles.StaticFilesConfiguration - StaticResourceHandler configured with folder = /web
+2025-09-07 22:10:08.272 [Thread-0] INFO  org.eclipse.jetty.util.log - Logging initialized @718ms to org.eclipse.jetty.util.log.Slf4jLog
+2025-09-07 22:10:08.320 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - == Spark has ignited ...
+2025-09-07 22:10:08.320 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - >> Listening on 0.0.0.0:4567
+2025-09-07 22:10:08.323 [Thread-0] INFO  org.eclipse.jetty.server.Server - jetty-9.4.48.v20220622; built: 2022-06-21T20:42:25.880Z; git: 6b67c5719d1f4371b33655ff2d047d24e171e49a; jvm 11.0.28+6
+2025-09-07 22:10:08.359 [Thread-0] INFO  org.eclipse.jetty.server.session - DefaultSessionIdManager workerName=node0
+2025-09-07 22:10:08.359 [Thread-0] INFO  org.eclipse.jetty.server.session - No SessionScavenger set, using defaults
+2025-09-07 22:10:08.363 [Thread-0] INFO  org.eclipse.jetty.server.session - node0 Scavenging every 600000ms
+2025-09-07 22:10:08.371 [Thread-0] ERROR spark.Spark - ignite failed
+java.io.IOException: Failed to bind to /0.0.0.0:4567
+	at org.eclipse.jetty.server.ServerConnector.openAcceptChannel(ServerConnector.java:349) ~[jetty-server-9.4.48.v20220622.jar:9.4.48.v20220622]
+	at org.eclipse.jetty.server.ServerConnector.open(ServerConnector.java:310) ~[jetty-server-9.4.48.v20220622.jar:9.4.48.v20220622]
+	at org.eclipse.jetty.server.AbstractNetworkConnector.doStart(AbstractNetworkConnector.java:80) ~[jetty-server-9.4.48.v20220622.jar:9.4.48.v20220622]
+	at org.eclipse.jetty.server.ServerConnector.doStart(ServerConnector.java:234) ~[jetty-server-9.4.48.v20220622.jar:9.4.48.v20220622]
+	at org.eclipse.jetty.util.component.AbstractLifeCycle.start(AbstractLifeCycle.java:73) ~[jetty-util-9.4.48.v20220622.jar:9.4.48.v20220622]
+	at org.eclipse.jetty.server.Server.doStart(Server.java:401) ~[jetty-server-9.4.48.v20220622.jar:9.4.48.v20220622]
+	at org.eclipse.jetty.util.component.AbstractLifeCycle.start(AbstractLifeCycle.java:73) ~[jetty-util-9.4.48.v20220622.jar:9.4.48.v20220622]
+	at spark.embeddedserver.jetty.EmbeddedJettyServer.ignite(EmbeddedJettyServer.java:154) ~[spark-core-2.9.4.jar:?]
+	at spark.Service.lambda$init$2(Service.java:633) ~[spark-core-2.9.4.jar:?]
+	at java.lang.Thread.run(Thread.java:829) [?:?]
+Caused by: java.net.BindException: Address already in use: bind
+	at sun.nio.ch.Net.bind0(Native Method) ~[?:?]
+	at sun.nio.ch.Net.bind(Net.java:459) ~[?:?]
+	at sun.nio.ch.Net.bind(Net.java:448) ~[?:?]
+	at sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:227) ~[?:?]
+	at sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:80) ~[?:?]
+	at org.eclipse.jetty.server.ServerConnector.openAcceptChannel(ServerConnector.java:344) ~[jetty-server-9.4.48.v20220622.jar:9.4.48.v20220622]
+	... 9 more
+2025-09-07 22:12:25.330 [main] INFO  spark.staticfiles.StaticFilesConfiguration - StaticResourceHandler configured with folder = /web
+2025-09-07 22:12:25.374 [Thread-0] INFO  org.eclipse.jetty.util.log - Logging initialized @744ms to org.eclipse.jetty.util.log.Slf4jLog
+2025-09-07 22:12:25.438 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - == Spark has ignited ...
+2025-09-07 22:12:25.438 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - >> Listening on 0.0.0.0:8080
+2025-09-07 22:12:25.443 [Thread-0] INFO  org.eclipse.jetty.server.Server - jetty-9.4.48.v20220622; built: 2022-06-21T20:42:25.880Z; git: 6b67c5719d1f4371b33655ff2d047d24e171e49a; jvm 11.0.28+6
+2025-09-07 22:12:25.475 [Thread-0] INFO  org.eclipse.jetty.server.session - DefaultSessionIdManager workerName=node0
+2025-09-07 22:12:25.477 [Thread-0] INFO  org.eclipse.jetty.server.session - No SessionScavenger set, using defaults
+2025-09-07 22:12:25.482 [Thread-0] INFO  org.eclipse.jetty.server.session - node0 Scavenging every 660000ms
+2025-09-07 22:12:25.755 [Thread-0] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@30f806a6{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2025-09-07 22:12:25.756 [Thread-0] INFO  org.eclipse.jetty.server.Server - Started @1127ms
+2025-09-07 22:12:44.777 [qtp2102280898-24] INFO  spark.http.matching.MatcherFilter - The requested route [/favicon.ico] has not been mapped in Spark for Accept: [image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8]
+2025-09-07 22:13:47.318 [main] INFO  spark.staticfiles.StaticFilesConfiguration - StaticResourceHandler configured with folder = /web
+2025-09-07 22:13:47.360 [Thread-0] INFO  org.eclipse.jetty.util.log - Logging initialized @811ms to org.eclipse.jetty.util.log.Slf4jLog
+2025-09-07 22:13:47.403 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - == Spark has ignited ...
+2025-09-07 22:13:47.403 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - >> Listening on 0.0.0.0:8081
+2025-09-07 22:13:47.411 [Thread-0] INFO  org.eclipse.jetty.server.Server - jetty-9.4.48.v20220622; built: 2022-06-21T20:42:25.880Z; git: 6b67c5719d1f4371b33655ff2d047d24e171e49a; jvm 23+37-2369
+2025-09-07 22:13:47.448 [Thread-0] INFO  org.eclipse.jetty.server.session - DefaultSessionIdManager workerName=node0
+2025-09-07 22:13:47.448 [Thread-0] INFO  org.eclipse.jetty.server.session - No SessionScavenger set, using defaults
+2025-09-07 22:13:47.450 [Thread-0] INFO  org.eclipse.jetty.server.session - node0 Scavenging every 660000ms
+2025-09-07 22:13:47.510 [Thread-0] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@d674d61{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+2025-09-07 22:13:47.510 [Thread-0] INFO  org.eclipse.jetty.server.Server - Started @963ms
+2025-09-07 22:14:03.115 [qtp1598506101-44] INFO  spark.http.matching.MatcherFilter - The requested route [/favicon.ico] has not been mapped in Spark for Accept: [image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8]
+2025-09-07 22:14:12.373 [qtp1598506101-42] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 22:14:24.602 [qtp1598506101-44] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 22:14:24.603 [qtp1598506101-44] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 22:14:24.606 [qtp1598506101-44] INFO  persistence.FileDataStorage - Saved 3 accounts to storage
+2025-09-07 22:14:33.522 [qtp1598506101-42] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 22:14:33.524 [qtp1598506101-42] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 22:14:33.526 [qtp1598506101-42] INFO  persistence.FileDataStorage - Saved 3 accounts to storage
+2025-09-07 22:14:52.425 [qtp1598506101-44] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 22:14:52.426 [qtp1598506101-44] INFO  persistence.FileDataStorage - Loaded 3 accounts from storage
+2025-09-07 22:14:52.427 [qtp1598506101-44] INFO  persistence.FileDataStorage - Saved 4 accounts to storage
+2025-09-07 22:14:52.427 [qtp1598506101-44] INFO  persistence.FileDataStorage - Added new account: ranjan
+2025-09-07 22:15:09.427 [qtp1598506101-48] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:15:16.225 [qtp1598506101-42] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:15:16.226 [qtp1598506101-42] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:15:16.227 [qtp1598506101-42] INFO  persistence.FileDataStorage - Saved 4 accounts to storage
+2025-09-07 22:15:29.273 [qtp1598506101-47] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:15:35.826 [qtp1598506101-42] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:15:47.897 [qtp1598506101-47] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:15:47.899 [qtp1598506101-47] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:15:47.899 [qtp1598506101-47] INFO  persistence.FileDataStorage - Saved 4 accounts to storage
+2025-09-07 22:15:59.522 [qtp1598506101-42] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:16:07.250 [qtp1598506101-47] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:16:10.377 [qtp1598506101-42] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:23:17.981 [main] INFO  spark.staticfiles.StaticFilesConfiguration - StaticResourceHandler configured with folder = /web
+2025-09-07 22:23:18.015 [Thread-0] INFO  org.eclipse.jetty.util.log - Logging initialized @754ms to org.eclipse.jetty.util.log.Slf4jLog
+2025-09-07 22:23:18.063 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - == Spark has ignited ...
+2025-09-07 22:23:18.063 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - >> Listening on 0.0.0.0:8081
+2025-09-07 22:23:18.068 [Thread-0] INFO  org.eclipse.jetty.server.Server - jetty-9.4.48.v20220622; built: 2022-06-21T20:42:25.880Z; git: 6b67c5719d1f4371b33655ff2d047d24e171e49a; jvm 23+37-2369
+2025-09-07 22:23:18.104 [Thread-0] INFO  org.eclipse.jetty.server.session - DefaultSessionIdManager workerName=node0
+2025-09-07 22:23:18.104 [Thread-0] INFO  org.eclipse.jetty.server.session - No SessionScavenger set, using defaults
+2025-09-07 22:23:18.112 [Thread-0] INFO  org.eclipse.jetty.server.session - node0 Scavenging every 660000ms
+2025-09-07 22:23:18.180 [Thread-0] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@d674d61{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+2025-09-07 22:23:18.180 [Thread-0] INFO  org.eclipse.jetty.server.Server - Started @921ms
+2025-09-07 22:23:33.952 [qtp1598506101-44] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:23:47.369 [qtp1598506101-36] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:23:47.369 [qtp1598506101-36] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:23:47.373 [qtp1598506101-36] INFO  persistence.FileDataStorage - Saved 4 accounts to storage
+2025-09-07 22:23:52.372 [qtp1598506101-42] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:23:52.374 [qtp1598506101-42] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:23:52.375 [qtp1598506101-42] INFO  persistence.FileDataStorage - Saved 4 accounts to storage
+2025-09-07 22:29:53.093 [main] INFO  spark.staticfiles.StaticFilesConfiguration - StaticResourceHandler configured with folder = /web
+2025-09-07 22:29:53.129 [Thread-0] INFO  org.eclipse.jetty.util.log - Logging initialized @751ms to org.eclipse.jetty.util.log.Slf4jLog
+2025-09-07 22:29:53.176 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - == Spark has ignited ...
+2025-09-07 22:29:53.176 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - >> Listening on 0.0.0.0:8081
+2025-09-07 22:29:53.179 [Thread-0] INFO  org.eclipse.jetty.server.Server - jetty-9.4.48.v20220622; built: 2022-06-21T20:42:25.880Z; git: 6b67c5719d1f4371b33655ff2d047d24e171e49a; jvm 23+37-2369
+2025-09-07 22:29:53.225 [Thread-0] INFO  org.eclipse.jetty.server.session - DefaultSessionIdManager workerName=node0
+2025-09-07 22:29:53.227 [Thread-0] INFO  org.eclipse.jetty.server.session - No SessionScavenger set, using defaults
+2025-09-07 22:29:53.228 [Thread-0] INFO  org.eclipse.jetty.server.session - node0 Scavenging every 660000ms
+2025-09-07 22:29:53.302 [Thread-0] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@d674d61{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+2025-09-07 22:29:53.303 [Thread-0] INFO  org.eclipse.jetty.server.Server - Started @927ms
+2025-09-07 22:30:16.160 [qtp2102280898-31] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:30:33.246 [qtp2102280898-21] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:30:33.248 [qtp2102280898-21] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:30:33.253 [qtp2102280898-21] INFO  persistence.FileDataStorage - Saved 4 accounts to storage
+2025-09-07 22:30:40.425 [qtp2102280898-31] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:30:40.425 [qtp2102280898-31] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:30:40.425 [qtp2102280898-31] INFO  persistence.FileDataStorage - Saved 4 accounts to storage
+2025-09-07 22:35:14.090 [main] INFO  spark.staticfiles.StaticFilesConfiguration - StaticResourceHandler configured with folder = /web
+2025-09-07 22:35:14.131 [Thread-0] INFO  org.eclipse.jetty.util.log - Logging initialized @735ms to org.eclipse.jetty.util.log.Slf4jLog
+2025-09-07 22:35:14.184 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - == Spark has ignited ...
+2025-09-07 22:35:14.184 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - >> Listening on 0.0.0.0:8080
+2025-09-07 22:35:14.188 [Thread-0] INFO  org.eclipse.jetty.server.Server - jetty-9.4.48.v20220622; built: 2022-06-21T20:42:25.880Z; git: 6b67c5719d1f4371b33655ff2d047d24e171e49a; jvm 11.0.28+6
+2025-09-07 22:35:14.219 [Thread-0] INFO  org.eclipse.jetty.server.session - DefaultSessionIdManager workerName=node0
+2025-09-07 22:35:14.220 [Thread-0] INFO  org.eclipse.jetty.server.session - No SessionScavenger set, using defaults
+2025-09-07 22:35:14.224 [Thread-0] INFO  org.eclipse.jetty.server.session - node0 Scavenging every 600000ms
+2025-09-07 22:35:14.451 [Thread-0] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@4504312b{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2025-09-07 22:35:14.451 [Thread-0] INFO  org.eclipse.jetty.server.Server - Started @1057ms
+2025-09-07 22:35:34.172 [qtp2129152792-28] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:35:47.106 [qtp2129152792-18] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:35:47.108 [qtp2129152792-18] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:35:47.111 [qtp2129152792-18] INFO  persistence.FileDataStorage - Saved 4 accounts to storage
+2025-09-07 22:35:51.857 [qtp2129152792-28] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:35:51.859 [qtp2129152792-28] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:35:51.860 [qtp2129152792-28] INFO  persistence.FileDataStorage - Saved 4 accounts to storage
+2025-09-07 22:36:12.837 [qtp2129152792-18] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:36:12.838 [qtp2129152792-18] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:36:12.839 [qtp2129152792-18] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:36:12.840 [qtp2129152792-18] INFO  persistence.FileDataStorage - Saved 4 accounts to storage
+2025-09-07 22:36:40.414 [qtp2129152792-28] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:36:40.415 [qtp2129152792-28] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:36:40.416 [qtp2129152792-28] INFO  persistence.FileDataStorage - Saved 4 accounts to storage
+2025-09-07 22:36:50.288 [qtp2129152792-18] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:36:50.288 [qtp2129152792-18] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:36:50.292 [qtp2129152792-18] INFO  persistence.FileDataStorage - Saved 4 accounts to storage
+2025-09-07 22:37:13.483 [qtp2129152792-28] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:37:14.753 [qtp2129152792-18] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:37:15.271 [qtp2129152792-28] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:37:15.528 [qtp2129152792-18] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:37:15.793 [qtp2129152792-28] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:37:21.697 [qtp2129152792-18] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:37:27.017 [qtp2129152792-28] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:37:32.202 [qtp2129152792-18] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:37:32.203 [qtp2129152792-18] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:37:32.205 [qtp2129152792-18] INFO  persistence.FileDataStorage - Saved 4 accounts to storage
+2025-09-07 22:45:47.210 [main] INFO  spark.staticfiles.StaticFilesConfiguration - StaticResourceHandler configured with folder = /web
+2025-09-07 22:45:47.250 [Thread-0] INFO  org.eclipse.jetty.util.log - Logging initialized @690ms to org.eclipse.jetty.util.log.Slf4jLog
+2025-09-07 22:45:47.321 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - == Spark has ignited ...
+2025-09-07 22:45:47.321 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - >> Listening on 0.0.0.0:8080
+2025-09-07 22:45:47.327 [Thread-0] INFO  org.eclipse.jetty.server.Server - jetty-9.4.48.v20220622; built: 2022-06-21T20:42:25.880Z; git: 6b67c5719d1f4371b33655ff2d047d24e171e49a; jvm 11.0.28+6
+2025-09-07 22:45:47.375 [Thread-0] INFO  org.eclipse.jetty.server.session - DefaultSessionIdManager workerName=node0
+2025-09-07 22:45:47.375 [Thread-0] INFO  org.eclipse.jetty.server.session - No SessionScavenger set, using defaults
+2025-09-07 22:45:47.384 [Thread-0] INFO  org.eclipse.jetty.server.session - node0 Scavenging every 660000ms
+2025-09-07 22:45:47.723 [Thread-0] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@2aa33173{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2025-09-07 22:45:47.724 [Thread-0] INFO  org.eclipse.jetty.server.Server - Started @1164ms
+2025-09-07 22:45:53.326 [qtp1959765967-21] INFO  spark.http.matching.MatcherFilter - The requested route [/js/scripts.js] has not been mapped in Spark for Accept: [*/*]
+2025-09-07 22:45:53.326 [qtp1959765967-19] INFO  spark.http.matching.MatcherFilter - The requested route [/css/styles.css] has not been mapped in Spark for Accept: [text/css,*/*;q=0.1]
+2025-09-07 22:47:05.568 [main] INFO  spark.staticfiles.StaticFilesConfiguration - StaticResourceHandler configured with folder = /web
+2025-09-07 22:47:05.608 [Thread-0] INFO  org.eclipse.jetty.util.log - Logging initialized @744ms to org.eclipse.jetty.util.log.Slf4jLog
+2025-09-07 22:47:05.660 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - == Spark has ignited ...
+2025-09-07 22:47:05.661 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - >> Listening on 0.0.0.0:8080
+2025-09-07 22:47:05.664 [Thread-0] INFO  org.eclipse.jetty.server.Server - jetty-9.4.48.v20220622; built: 2022-06-21T20:42:25.880Z; git: 6b67c5719d1f4371b33655ff2d047d24e171e49a; jvm 11.0.28+6
+2025-09-07 22:47:05.694 [Thread-0] INFO  org.eclipse.jetty.server.session - DefaultSessionIdManager workerName=node0
+2025-09-07 22:47:05.694 [Thread-0] INFO  org.eclipse.jetty.server.session - No SessionScavenger set, using defaults
+2025-09-07 22:47:05.698 [Thread-0] INFO  org.eclipse.jetty.server.session - node0 Scavenging every 600000ms
+2025-09-07 22:47:05.924 [Thread-0] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@6ff13877{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2025-09-07 22:47:05.924 [Thread-0] INFO  org.eclipse.jetty.server.Server - Started @1061ms
+2025-09-07 22:48:08.545 [qtp811171931-26] INFO  persistence.FileDataStorage - Loaded 4 accounts from storage
+2025-09-07 22:49:56.474 [main] INFO  spark.staticfiles.StaticFilesConfiguration - StaticResourceHandler configured with folder = /web
+2025-09-07 22:49:56.517 [Thread-0] INFO  org.eclipse.jetty.util.log - Logging initialized @694ms to org.eclipse.jetty.util.log.Slf4jLog
+2025-09-07 22:49:56.593 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - == Spark has ignited ...
+2025-09-07 22:49:56.593 [Thread-0] INFO  spark.embeddedserver.jetty.EmbeddedJettyServer - >> Listening on 0.0.0.0:8080
+2025-09-07 22:49:56.599 [Thread-0] INFO  org.eclipse.jetty.server.Server - jetty-9.4.48.v20220622; built: 2022-06-21T20:42:25.880Z; git: 6b67c5719d1f4371b33655ff2d047d24e171e49a; jvm 11.0.28+6
+2025-09-07 22:49:56.647 [Thread-0] INFO  org.eclipse.jetty.server.session - DefaultSessionIdManager workerName=node0
+2025-09-07 22:49:56.647 [Thread-0] INFO  org.eclipse.jetty.server.session - No SessionScavenger set, using defaults
+2025-09-07 22:49:56.653 [Thread-0] INFO  org.eclipse.jetty.server.session - node0 Scavenging every 660000ms
+2025-09-07 22:49:56.900 [Thread-0] INFO  org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@52061fe5{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2025-09-07 22:49:56.900 [Thread-0] INFO  org.eclipse.jetty.server.Server - Started @1079ms

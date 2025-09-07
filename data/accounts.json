@@ -1,0 +1,26 @@
+{
+  "admin": {
+    "accountNumber": "admin",
+    "pin": "admin",
+    "balance": 900000.0,
+    "creationDate": "2025-09-07T02:27:51.6859471"
+  },
+  "3743826054": {
+    "accountNumber": "3743826054",
+    "pin": "1234",
+    "balance": 0.0,
+    "creationDate": "2025-09-07T18:22:30.0655978"
+  },
+  "8809515169": {
+    "accountNumber": "8809515169",
+    "pin": "1234",
+    "balance": 0.0,
+    "creationDate": "2025-09-07T18:36:32.1950323"
+  },
+  "ranjan": {
+    "accountNumber": "ranjan",
+    "pin": "ranjan",
+    "balance": 123.0,
+    "creationDate": "2025-09-07T22:14:52.4254576"
+  }
+}
